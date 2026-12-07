@@ -1,0 +1,6 @@
+{
+  "name": "Soso — Assistant Vocal de Sofiane Nassori",
+  "description": "Assistant vocal multilingue (FR, EN, ES, AR, KO) de Sofiane Nassori, étudiant en Master Business Engineering à l'ESCE.",
+  "requestFramePermissions": ["microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
